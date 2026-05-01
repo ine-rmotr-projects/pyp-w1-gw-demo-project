@@ -33,7 +33,7 @@ setup(
     maintainer='rmotr.com',
     tests_require=[
         'coverage==4.1',
-        'pytest==2.9.2',
+        'pytest==9.0.3',
         'pytest-cov==2.3.0'
     ],
     zip_safe=False,
